@@ -21,3 +21,12 @@ data/progress.json
 # Temporary files
 *.log
 *.tmp
+
+# Local cat repository and backups
+Assets/Cats/
+Backups/
+Data/cats*.json
+Data/download_report*.json
+
+# API credentials
+.env
